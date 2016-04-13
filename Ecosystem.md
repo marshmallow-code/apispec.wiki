@@ -1,0 +1,15 @@
+**A list of a few apispec-related repositories. Please don't hesitate to add yours here.**
+
+## Libraries using apispec
+
+* [jmcarp/flask-apispec](https://github.com/jmcarp/flask-apispec) - Lightweight tool for building REST APIs in Flask, integrating webargs, marshmallow, and apispec
+* [4Catalyzer/flask-resty](https://github.com/4Catalyzer/flask-resty) - "Building blocks for REST APIs for Flask"
+* [klen/flask-restler](https://github.com/klen/flask-restler) - "Yet another REST library for Flask"
+
+## Example projects
+
+* [frol/flask-restplus-server-example](https://github.com/frol/flask-restplus-server-example) - Example application that uses a patched version of [Flask-RESTPlus](https://github.com/noirbizarre/flask-restplus) that integrates with webargs, marshmallow, and apispec.
+
+## 3rd-party plugins
+
+* [AndrewPashkin/apispec_restful](https://github.com/AndrewPashkin/apispec_restful) - Integration with [Flask-RESTful](https://github.com/AndrewPashkin/apispec_restful)
