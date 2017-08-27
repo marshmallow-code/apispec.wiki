@@ -13,3 +13,4 @@
 ## 3rd-party plugins
 
 * [AndrewPashkin/apispec_restful](https://github.com/AndrewPashkin/apispec_restful) - Integration with [Flask-RESTful](https://github.com/AndrewPashkin/apispec_restful)
+* [theirix/apispec-flask-restful](https://github.com/theirix/apispec-flask-restful) - Flask-RESTful plugin for apispec
