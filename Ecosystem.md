@@ -16,4 +16,4 @@
 * [theirix/apispec-flask-restful](https://github.com/theirix/apispec-flask-restful) - Flask-RESTful plugin for apispec
 * [mathewmarcus/apispec-chalice](https://github.com/mathewmarcus/apispec-chalice) - [Chalice](https://github.com/aws/chalice) plugin for apispec
 * [timakro/apispec-oneofschema](https://github.com/timakro/apispec-oneofschema) - Plugin for apispec providing support for Marshmallow-OneOfSchema schemas
-* [timakro/swaggerinherit](https://github.com/timakro/apispec-swaggerinherit) - Plugin for apispec adding support for Swagger-style inheritance using `allOf`
+* [timakro/apispec-swaggerinherit](https://github.com/timakro/apispec-swaggerinherit) - Plugin for apispec adding support for Swagger-style inheritance using `allOf`
