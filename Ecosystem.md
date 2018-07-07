@@ -14,6 +14,8 @@
 ## 3rd-party plugins
 
 * [AndrewPashkin/apispec_restful](https://github.com/AndrewPashkin/apispec_restful) - Integration with [Flask-RESTful](https://github.com/AndrewPashkin/apispec_restful)
+* [brunoais/apispec-clear-unusable](https://github.com/brunoais/apispec-clear-unusable) - Plugin for apispec which helps reusing the documentation on a muti-endpoint function/method by deleting rules that are invalid for the current setup
+* [brunoais/apispec-decorated-crawler](https://github.com/brunoais/apispec-decorated-crawler) - Plugin for apispec which helps reusing the documentation by using a decorated function stack.
 * [theirix/apispec-flask-restful](https://github.com/theirix/apispec-flask-restful) - Flask-RESTful plugin for apispec
 * [mathewmarcus/apispec-chalice](https://github.com/mathewmarcus/apispec-chalice) - [Chalice](https://github.com/aws/chalice) plugin for apispec
 * [timakro/apispec-oneofschema](https://github.com/timakro/apispec-oneofschema) - Plugin for apispec providing support for Marshmallow-OneOfSchema schemas
