@@ -14,6 +14,7 @@
 
 ## 3rd-party plugins
 
+* [alysivji/falcon-apispec](https://github.com/alysivji/falcon-apispec) - [Falcon](https://github.com/falconry/falcon) plugin for apispec
 * [AndrewPashkin/apispec_restful](https://github.com/AndrewPashkin/apispec_restful) - Integration with [Flask-RESTful](https://github.com/AndrewPashkin/apispec_restful)
 * [brunoais/apispec-clear-unusable](https://github.com/brunoais/apispec-clear-unusable) - Plugin for apispec which helps reusing the documentation on a muti-endpoint function/method by deleting rules that are invalid for the current setup
 * [brunoais/apispec-decorated-crawler](https://github.com/brunoais/apispec-decorated-crawler) - Plugin for apispec which helps reusing the documentation by using a decorated function stack.
