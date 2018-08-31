@@ -7,6 +7,7 @@
 * [klen/flask-restler](https://github.com/klen/flask-restler) - "Yet another REST library for Flask"
 * [ergo/pyramid_apispec](https://github.com/ergo/pyramid_apispec) - ApiSpec helpers + api explorer for Pyramid REST applications
 * [Nobatek/flask-rest-api](https://github.com/Nobatek/flask-rest-api) - REST API framework built upon marshmallow, webargs, and apispec.
+* [aiohttp-apispec](https://github.com/maximdanilchenko/aiohttp-apispec) - Build and document REST APIs with `aiohttp` and `apispec` (like `flask-apispec`, but for `aiohttp`)
 
 ## Example projects
 
