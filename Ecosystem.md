@@ -9,6 +9,7 @@
 * [klen/flask-restler](https://github.com/klen/flask-restler) - "Yet another REST library for Flask"
 * [maximdanilchenko/aiohttp-apispec](https://github.com/maximdanilchenko/aiohttp-apispec) - Build and document REST APIs with `aiohttp` and `apispec` (like `flask-apispec`, but for `aiohttp`)
 * [Nobatek/flask-rest-api](https://github.com/Nobatek/flask-rest-api) - REST API framework built upon marshmallow, webargs, and apispec.
+* [Woile/starlette-apispec](https://github.com/Woile/starlette-apispec) - Integration with [Starlette](https://www.starlette.io/).
 
 ## Example projects
 
