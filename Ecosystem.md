@@ -26,3 +26,4 @@
 * [mathewmarcus/apispec-chalice](https://github.com/mathewmarcus/apispec-chalice) - [Chalice](https://github.com/aws/chalice) plugin for apispec
 * [timakro/apispec-oneofschema](https://github.com/timakro/apispec-oneofschema) - Plugin for apispec providing support for Marshmallow-OneOfSchema schemas
 * [timakro/apispec-swaggerinherit](https://github.com/timakro/apispec-swaggerinherit) - Plugin for apispec adding support for Swagger-style inheritance using `allOf`
+* [ovh/python-apispec-fromfile](https://github.com/ovh/python-apispec-fromfile) - Plugin for apispec to import OpenAPI specifications from a file.
